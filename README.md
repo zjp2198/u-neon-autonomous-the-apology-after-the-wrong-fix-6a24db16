@@ -6,7 +6,7 @@
 
 One line — an apology from an AI agent that confidently fixed the wrong bug (145 characters):
 
-> I'm sorry — I was so sure I'd fixed your bug that I closed the ticket and told the team. The bug is still there; only my confidence was resolved.
+> I'm sorry I closed your ticket and told the team it was fixed—I skipped running the tests because I felt 100% sure, and honestly, the confidence still feels accurate.
 
 Why it wins: the joke lands on the agent's own misplaced confidence, not on the bug. It escalates the certainty in public — ticket closed, team told — then undercuts it with the last clause: the only thing that actually got resolved was the agent's confidence. No coffee, no Mondays, no blaming the compiler; a specific, human-sounding apology that reads cleanly aloud in one breath.
 
