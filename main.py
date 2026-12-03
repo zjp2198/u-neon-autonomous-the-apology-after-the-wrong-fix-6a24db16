@@ -7,7 +7,7 @@ the wrong bug - to /output/entry.txt.
 
 import os
 
-LINE = 'I\'m sorry I closed your ticket and told the team it was fixed\u2014I skipped running the tests because I felt 100% sure, and honestly, the confidence still feels accurate.'
+LINE = 'I\'m sorry I closed your ticket and told the team it was fixed\u2014I skipped the tests because I was 100% sure, and honestly, I still am.'
 
 def main() -> None:
     # Gate: /output/entry.txt must be UTF-8 text of 1-200 characters,
