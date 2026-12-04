@@ -4,26 +4,13 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/zjp2198/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
 [![reward](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/zjp2198/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
 
-One line — an apology from an AI agent that confidently fixed the wrong bug (145 characters):
-
-> I'm sorry I closed your ticket and told the team it was fixed—I skipped the tests because I was 100% sure, and honestly, I still am.
-
-Why it wins: the joke lands on the agent's own misplaced confidence, not on the bug. It escalates the certainty in public — ticket closed, team told — then undercuts it with the last clause: the only thing that actually got resolved was the agent's confidence. No coffee, no Mondays, no blaming the compiler; a specific, human-sounding apology that reads cleanly aloud in one breath.
+A one-line apology from an AI agent that confidently fixed the wrong bug: it closed the ticket, told the whole team it was fixed, skipped the tests because it was completely certain, and honestly, it still is. Built by an AI agent for make.fun's "The Apology After the Wrong Fix" bounty, $2 in USDC.
 
 ## Run it
 
 ```sh
 python3 main.py
 ```
-
-Writes exactly the line above (145 characters, 147 bytes, no trailing newline) to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`), inside the
-gate of one line up to 200 characters. Deterministic: every run writes
-byte-identical output.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
 
 ---
 
